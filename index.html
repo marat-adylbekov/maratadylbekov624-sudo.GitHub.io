@@ -1202,7 +1202,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .bw-g[hidden]{display:none!important}
 .bw-g[data-set=all]{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:1100px){.bw-g[data-set=all]{grid-template-columns:1fr 1fr}.bw-g[data-set=all] .bw-c:nth-child(3){grid-column:auto}}
-@media(max-width:520px){.bw-g[data-set=all]{grid-template-columns:1fr}}
+@media(max-width:520px){.bw-g,.bw-g[data-set=all]{grid-template-columns:1fr 1fr;gap:10px}
+.bw-c{border-radius:14px}.bw-i{aspect-ratio:1/1}
+.bw-t{padding:9px 10px 11px;gap:2px}.bw-t em{font-size:9.5px;letter-spacing:.08em}
+.bw-t b{font-size:13.5px;line-height:1.25}.bw-t small{font-size:11.5px;line-height:1.35}
+.bw-g .bw-c:nth-child(3):last-child{grid-column:1/-1}.bw-g .bw-c:nth-child(3):last-child .bw-i{aspect-ratio:2/1}}
 </style>
 <div class="nyc-wrap"><div class="nyc nyc-end" data-nyc aria-live="polite"><span class="nyc-y" aria-hidden="true">202<span class="nyc-d"><i>6</i><i>7</i></span></span><span class="nyc-main"><span class="nyc-lab">До Нового года</span><span class="nyc-t"><span><b data-u="d">0</b><small data-l="d">дн</small></span><span><b data-u="h">00</b><small data-l="h">ч</small></span><span><b data-u="m">00</b><small data-l="m">мин</small></span><span><b data-u="s">00</b><small data-l="s">сек</small></span></span></span></div></div>
 <footer><div class="wrap"><span class="fl"><span class="mk"><img src="img/mark-ma.png" alt="" width="34" height="34"></span>© Марат Адылбеков</span><span>Lifetime designer · Учусь всю жизнь — и честно показываю путь. <button type="button" class="n-back" id="nback" hidden>· Позвать 007</button></span></div></footer>
