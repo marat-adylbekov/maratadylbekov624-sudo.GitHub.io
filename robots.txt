@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marat-adylbekov.github.io/sitemap.xml
+Sitemap: https://maratadylbekov.com/sitemap.xml
