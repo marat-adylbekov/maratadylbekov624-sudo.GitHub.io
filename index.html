@@ -138,7 +138,7 @@ section+section{border-top:1px solid var(--line)}
 .wc small{font:600 12.5px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 .wc h3{font-size:20px;line-height:1.25}
 .wc p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
-.wc.big{grid-column:span 2}
+.wc.big,.wc.wide{grid-column:span 2}
 .wc.big+.wc .im{flex:1;aspect-ratio:auto;min-height:220px}
 .wc.big .im{aspect-ratio:16/9}
 .wc.big h3{font-size:26px}
@@ -231,7 +231,7 @@ section+section{border-top:1px solid var(--line)}
  .facts{grid-template-columns:1fr 1fr;margin-top:40px}
  .facts div:nth-child(3){padding-left:0;border-left:0}
  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
- .wk{grid-template-columns:1fr 1fr}
+ .wk{grid-template-columns:1fr 1fr;grid-auto-flow:dense}
  .wc.big{grid-column:1/-1}
  .two,.ct-g{grid-template-columns:1fr;gap:40px}
  .aw li{grid-template-columns:1fr;gap:4px}
@@ -257,6 +257,7 @@ section+section{border-top:1px solid var(--line)}
  .do p{font-size:14px}
  .st{grid-template-columns:1fr}
  .wk{grid-template-columns:1fr;gap:14px}
+ .wc.wide{grid-column:auto}
  .wc.big h3{font-size:22px}
  .cl b{font-size:17px}
 }
@@ -366,12 +367,13 @@ section+section{border-top:1px solid var(--line)}
   <div class="wk">
     <a class="wc big rv" href="projects.html#w-kurultai"><span class="new" data-en="New · December 2026">Новое · декабрь 2026</span><span class="im"><img src="img/kur-wall.webp" alt="Пресс-волл УТРК на «Курултай 2026»" loading="lazy"></span><span class="tx"><small data-en="Graphics · on air at UTRK">Графика · в эфире УТРК</small><h3 data-en="UTRK press wall at the 5th People's Kurultai">Пресс-волл УТРК на V Народном курултае</h3><p data-en="Adapted the layout to UTRK style, prepared it for print and oversaw installation of the live-broadcast set.">Адаптировал макет под стиль УТРК, подготовил к печати и проследил за монтажом площадки прямого эфира.</p></span></a>
     <a class="wc rv" href="projects.html#w-kgloto"><span class="im"><img src="img/kg-real1.webp" alt="" loading="lazy" style="object-position:50% 40%"></span><span class="tx"><small data-en="3D · on air at UTRK">3D · в эфире УТРК</small><h3 data-en="KG Loto studio">Студия KG Loto</h3><p data-en="From a 3D sketch in Cinema 4D to a real studio.">От 3D-эскиза в Cinema 4D до реальной студии.</p></span></a>
+    <a class="wc big rv" href="projects.html#w-ferma"><span class="new" data-en="New · December 2026">Новое · декабрь 2026</span><span class="im"><img src="img/farm-1.webp" alt="3D-визуализация современной животноводческой базы" loading="lazy"></span><span class="tx"><small data-en="3D · architecture · concept">3D · архитектура · эскизный проект</small><h3 data-en="Modern livestock farm">Современная животноводческая база</h3><p data-en="House, sheep barn, pens and yard in one complex: plans, interiors and a video walkthrough.">Дом, кашар, загоны и двор в одном комплексе: планировки, интерьеры и видеообход.</p></span></a>
     <a class="wc rv" href="projects.html#f-broadcast"><span class="im"><img src="img/forum-screen.webp" alt="" loading="lazy"></span><span class="tx"><small>Broadcast · УТРК</small><h3 data-en="Media forum «Kyrgyz Radio — 95»">Медиафорум «Кыргыз радио — 95 жыл»</h3><p data-en="LED stage screen graphics and event design.">Графика LED-экрана сцены и оформление события.</p></span></a>
     <a class="wc rv" href="projects.html#w-real"><span class="im"><img src="img/br-set-red.webp" alt="" loading="lazy"></span><span class="tx"><small data-en="Graphics · produced">Графика · реализовано</small><h3 data-en="UTRK gift sets and merchandise">Подарочные наборы и продукция УТРК</h3><p data-en="Packaging and print design — produced in a print run.">Дизайн упаковки и полиграфии — выпущено тиражом.</p></span></a>
     <a class="wc rv" href="projects.html#f-sled"><span class="im"><img src="img/sh-y4.webp" alt="" loading="lazy" style="object-position:50% 25%"></span><span class="tx"><small data-en="Fashion · awards">Fashion · награды</small><h3 data-en="«Sled» graduation collection">Дипломная коллекция «След»</h3><p data-en="KSUCTA, Institute of Innovative Professions, Design department. 3rd place at Nomad Style, magazine, runway in St Petersburg.">КГУСТА, Институт инновационных профессий, кафедра «Дизайн». III место «Стиль кочевника», журнал, подиум в Санкт-Петербурге.</p></span></a>
     <a class="wc rv" href="projects.html#f-fashion"><span class="im"><img src="img/at-roses.webp" alt="" loading="lazy"></span><span class="tx"><small data-en="Moscow · RASARIO">Москва · RASARIO</small><h3 data-en="Sample tailor">Портной-лаборант</h3><p data-en="Evening and bridal pieces of the brand that I sewed.">Сшитые мной вечерние и свадебные изделия бренда.</p></span></a>
     <a class="wc rv" href="projects.html#f-babybee"><span class="im"><img src="img/bb-group.webp" alt="" loading="lazy"></span><span class="tx"><small data-en="Children's wear · 2021">Детская одежда · 2021</small><h3>Baby Bee</h3><p data-en="Design, pattern and samples — from sketch to product.">Дизайн, конструкция и образцы — от эскиза до изделия.</p></span></a>
-    <a class="wc all rv" href="projects.html#works"><h3 data-en="All projects">Все проекты</h3><p data-en="Over 70 works in six folders: broadcast, 3D, graphics, fashion, «Sled» and Baby Bee — with sketches, process and result.">Больше 70 работ в шести папках: эфир, 3D, графика, fashion, «След» и Baby Bee — с эскизами, процессом и результатом.</p><em data-en="See all projects →">Смотреть все проекты →</em></a>
+    <a class="wc all wide rv" href="projects.html#works"><h3 data-en="All projects">Все проекты</h3><p data-en="Over 70 works in six folders: broadcast, 3D, graphics, fashion, «Sled» and Baby Bee — with sketches, process and result.">Больше 70 работ в шести папках: эфир, 3D, графика, fashion, «След» и Baby Bee — с эскизами, процессом и результатом.</p><em data-en="See all projects →">Смотреть все проекты →</em></a>
   </div>
 </div></section>
 
